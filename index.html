@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio — Cesde 2026</title>
+    <!-- TAILWIND CDN (Framework) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#f43f5e',
+                        dark: '#0f172a',
+                        card: 'rgba(30,41,59,0.75)'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- CSS PROPIO (Flexbox, animaciones, variables) -->
+    <link rel="stylesheet" href="Css.css">
+</head>
+<body>
+
+<!-- ===== HEADER — Flexbox documentado en Css.css ===== -->
+<header class="header">
+    <div class="header__content">
+        <!-- LOGO -->
+      <a href="index.html" class="text-2xl font-black tracking-tight inline-block hover:opacity-80 transition-opacity" style="background:linear-gradient(90deg,#6366f1,#f43f5e);-webkit-background-clip:text;-webkit-text-fill-color:transparent">
+    CESDE
+</a>
+
+        <h1 class="header__title">Panel Académico 2026-1</h1>
+
+        <!-- NAV — Flexbox row via .nav__list -->
+        <nav>
+            <ul class="nav__list">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="#horarios">Horario</a></li>
+                <li><a href="#recursos">Video</a></li>
+                <li><a href="login.html">Acceso</a></li>
+                <li><a href="register.html">Registro</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- ===== HERO — Tailwind utilities ===== -->
+    <section class="text-center px-4 pt-16 pb-10">
+        <p class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-3">Bienvenido al sistema académico</p>
+        <h2 class="text-4xl md:text-5xl font-black mb-4" style="background:linear-gradient(90deg,#6366f1,#f43f5e);-webkit-background-clip:text;-webkit-text-fill-color:transparent">
+            Gestión de Horarios
+        </h2>
+        <p class="text-slate-400 max-w-xl mx-auto mb-8 text-base">
+            Consulta tus clases, accede a recursos multimedia y gestiona tu proceso académico desde un solo lugar.
+        </p>
+        <!-- Botones de navegación con estilos Tailwind -->
+        <div class="flex flex-wrap justify-center gap-3">
+            <a href="login.html"
+               class="px-6 py-3 rounded-xl font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-indigo-500/40"
+               style="background:linear-gradient(135deg,#6366f1,#f43f5e)">
+                Iniciar Sesión
+            </a>
+            <a href="register.html"
+               class="px-6 py-3 rounded-xl font-bold border-2 border-indigo-500 text-indigo-400 transition-all duration-300 hover:bg-indigo-500/10 hover:-translate-y-1">
+                Crear Cuenta
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== TARJETAS STATS — Tailwind Grid ===== -->
+    <div class="max-w-3xl mx-auto px-4 mb-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="rounded-2xl p-4 text-center border border-slate-700 bg-slate-800/50 hover:border-indigo-500 transition-colors duration-300">
+                <div class="text-3xl font-black text-indigo-400">5</div>
+                <div class="text-xs text-slate-400 mt-1">Asignaturas</div>
+            </div>
+            <div class="rounded-2xl p-4 text-center border border-slate-700 bg-slate-800/50 hover:border-rose-500 transition-colors duration-300">
+                <div class="text-3xl font-black text-rose-400">4</div>
+                <div class="text-xs text-slate-400 mt-1">Días de clase</div>
+            </div>
+            <div class="rounded-2xl p-4 text-center border border-slate-700 bg-slate-800/50 hover:border-indigo-500 transition-colors duration-300">
+                <div class="text-3xl font-black text-indigo-400">2026</div>
+                <div class="text-xs text-slate-400 mt-1">Período</div>
+            </div>
+            <div class="rounded-2xl p-4 text-center border border-slate-700 bg-slate-800/50 hover:border-rose-500 transition-colors duration-300">
+                <div class="text-3xl font-black text-rose-400">1</div>
+                <div class="text-xs text-slate-400 mt-1">Semestre</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== HORARIO — CSS propio + table ===== -->
+    <section id="horarios" class="section--box">
+        <div class="section__decor section__decor--animated"
+             style="background:linear-gradient(90deg,#6366f1,#f43f5e,#6366f1);background-size:200%"></div>
+        <h2 class="text-2xl font-bold mb-1">Horario Semanal de Clase</h2>
+        <p class="text-sm text-slate-400 mb-4">Distribución de asignaturas y bloques de tiempo asignados.</p>
+
+        <div class="table__scroll">
+            <table class="table">
+                <caption>Calendario Académico Vigente — 2026-1</caption>
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>Lunes</th>
+                        <th>Martes</th>
+                        <th>Miércoles</th>
+                        <th>Jueves</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="text-slate-400 text-sm">07:30 – 10:30</td>
+                        <td class="table__subject">Lógica Programación</td>
+                        <td class="table__subject">Metodologías Ágiles</td>
+                        <td class="table__subject">Lógica Programación</td>
+                        <td class="table__subject">Cátedra</td>
+                    </tr>
+                    <tr>
+                        <td class="text-slate-400 text-sm">10:30 – 12:30</td>
+                        <td class="table__subject">Base de Datos</td>
+                        <td class="table__subject">Inglés</td>
+                        <td class="table__subject">Web 1</td>
+                        <td class="table__subject">Algoritmos</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ===== VIDEO — CSS propio ===== -->
+    <section id="recursos" class="section--box">
+        <div class="section__decor"></div>
+        <h3 class="text-xl font-bold mb-1">Recursos Multimedia</h3>
+        <p class="text-sm text-slate-400 mb-2">Tutorial interactivo para gestionar tu proceso académico.</p>
+        <div class="video">
+            <iframe src="https://www.youtube.com/embed/TcGoS1Ut6Ic"
+                    title="Tutorial Cesde" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <!-- ===== CTA TAILWIND ===== -->
+    <section class="max-w-900 mx-auto px-4 mb-12 text-center">
+        <div class="rounded-2xl border border-slate-700 bg-slate-800/40 p-8">
+            <h3 class="text-xl font-bold mb-2">¿Listo para comenzar?</h3>
+            <p class="text-slate-400 text-sm mb-5">Accede al sistema o crea tu cuenta estudiantil.</p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="login.html"
+                   class="px-8 py-3 rounded-xl font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-indigo-500/40"
+                   style="background:linear-gradient(135deg,#6366f1,#f43f5e)">
+                    Ir al Login
+                </a>
+                <a href="register.html"
+                   class="px-8 py-3 rounded-xl font-bold border border-indigo-500 text-indigo-400 transition-all duration-300 hover:bg-indigo-500/10">
+                    Registrarme
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <section id="contacto" class="section--box">
+        <div class="section__decor"></div>
+        <h3 class="text-lg font-bold mb-1">Centro de Soporte Técnico</h3>
+        <p class="text-sm text-slate-400 mb-4">¿Tienes algún problema? Escríbenos.</p>
+        <form>
+            <label for="nombre2">Nombre de contacto</label>
+            <input id="nombre2" type="text" placeholder="Tu nombre">
+
+            <label for="mensaje">¿Cómo podemos ayudarte?</label>
+            <textarea id="mensaje" rows="3" placeholder="Describe tu requerimiento..."></textarea>
+
+            <button type="submit" class="btn">Enviar Mensaje</button>
+        </form>
+    </section>
+
+    <div class="footer__bottom">
+        <p>© 2026 Cesde — Gestión de Horarios Académicos | Facultad de Software</p>
+    </div>
+</footer>
+
+</body>
+</html>
